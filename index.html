@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050202" />
+  <title>Wheel of Chaos — Dragon Vault</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app" id="app">
+    <section class="hero">
+      <div class="embers" aria-hidden="true"></div>
+      <div class="vault" aria-hidden="true">
+        <div class="dragon left"><span class="eye"></span><span class="flame"></span></div>
+        <div class="dragon right"><span class="eye"></span><span class="flame"></span></div>
+        <div class="vault-ring outer"></div>
+        <div class="vault-ring inner"></div>
+        <div class="vault-core"></div>
+        <div class="winner-frame"></div>
+      </div>
+
+      <header class="title-block">
+        <div class="eyebrow">Chaos Draft</div>
+        <h1>Dragon Vault</h1>
+      </header>
+
+      <section class="stage" id="stage" aria-label="Selected booster packs"></section>
+
+      <section class="result" id="result" aria-live="polite">
+        <span class="result-label">Chosen Pack</span>
+        <strong id="winnerName">Ready</strong>
+      </section>
+
+      <button class="spin-button" id="spinBtn">SPIN</button>
+    </section>
+
+    <section class="pack-tray" aria-label="Your packs">
+      <div class="tray-head">
+        <h2>Your Packs</h2>
+        <div class="tray-tools">
+          <span id="selectedCount">5 selected</span>
+          <input id="searchInput" type="search" placeholder="Search" />
+        </div>
+      </div>
+      <div class="pack-list" id="packList"></div>
+      <button class="add-pack" id="addPackBtn" type="button">+ Add Pack</button>
+    </section>
+
+    <dialog class="add-dialog" id="addDialog">
+      <form method="dialog" class="add-form">
+        <h2>Add Custom Pack</h2>
+        <input id="customName" type="text" placeholder="Pack name" />
+        <input id="customFile" type="file" accept="image/*" />
+        <div class="dialog-actions">
+          <button value="cancel">Cancel</button>
+          <button id="saveCustomBtn" value="default" type="button">Add</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
